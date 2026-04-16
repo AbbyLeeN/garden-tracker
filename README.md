@@ -2,7 +2,7 @@
 
 A personal herb and garden journal app for tracking medicinal and culinary plants from seed to harvest.
 
-Built for growers who want more than a spreadsheet — this app gives each plant its own space for notes, milestones, harvest logs, and reference information.
+Built for growers who want more than a spreadsheet.  This app gives each plant its own space for notes, milestones, harvest logs, and reference information.
 
 ---
 
@@ -38,7 +38,7 @@ Then open `http://localhost:5173` in your browser.
 
 ## Status
 
-This app is currently in active development and being shared for community feedback. If you try it out, I'd love to hear what you think — what's useful, what's missing, what could be better.
+This app is currently in active development and being shared for community feedback. If you try it out, I'd love to hear what you think!  What's useful, what's missing, what could be better.
 
 Feel free to open an [Issue](../../issues) on GitHub with feedback, bug reports, or feature ideas.
 
